@@ -44,7 +44,7 @@ const projects = [
       "A refined corporate website that turns a complex insurance offering into a clear, credible and straightforward client experience.",
     services: ["Strategy", "Web design", "Development", "SEO"],
     image: pcib,
-    url: "https://peterchristieins.co.za",
+    url: "https://www.peterchristieins.co.za",
     year: "2026",
     tone: "pcib",
   },
