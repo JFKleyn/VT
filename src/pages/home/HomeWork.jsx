@@ -27,7 +27,7 @@ const projects = [
     services: ["Strategy", "Web design", "Development", "SEO"],
     desktop: pcibDesktop,
     mobile: pcibMobile,
-    url: "https://peterchristieins.co.za",
+    url: "https://www.peterchristieins.co.za",
     theme: "pcib",
   },
 ];
